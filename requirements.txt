@@ -1,0 +1,4 @@
+numpy>=1.24.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+# dx_engine is pre-installed in DEEPX DX-All-Suite v2.3.0 (venv-dx-runtime)
